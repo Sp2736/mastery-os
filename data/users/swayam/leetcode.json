@@ -866,7 +866,8 @@
           "id": "232",
           "title": "Implement Queue using Stacks",
           "url": "https://leetcode.com/problems/implement-queue-using-stacks/",
-          "completed": false
+          "completed": true,
+          "completedAt": "2026-12-08T04:31:15.408Z"
         },
         {
           "id": "844",
