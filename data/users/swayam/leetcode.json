@@ -860,7 +860,8 @@
           "id": "150",
           "title": "Evaluate Reverse Polish Notation",
           "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
-          "completed": false
+          "completed": true,
+          "completedAt": "2026-12-08T04:40:13.974Z"
         },
         {
           "id": "232",
